@@ -1,0 +1,22 @@
+# Ignore local build output
+target/
+*.jar
+*.war
+
+# Ignore IDE settings
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Ignore Maven wrapper and CLI files
+.mvn/
+mvnw
+mvnw.cmd
+.git/
+.gitignore
+.gitattributes
+
+# Ignore env file to prevent secret leakage
+.env
