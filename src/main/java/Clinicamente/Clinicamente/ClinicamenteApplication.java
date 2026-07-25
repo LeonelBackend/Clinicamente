@@ -1,4 +1,4 @@
-package Clinicamente.Clinicamente;
+package com.clinicamente.clinicamente;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
